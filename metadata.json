@@ -1,0 +1,13 @@
+{
+  "name": "Hotspot Manager",
+  "description": "Quick Settings toggle for custom Wi-Fi hotspot management.",
+  "uuid": "hotspot@shivzee.in",
+  "settings-schema": "org.gnome.shell.extensions.hotspot",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "49"
+  ],
+  "url": "https://github.com/shivam1608/hotspot-manager-gnome"
+}

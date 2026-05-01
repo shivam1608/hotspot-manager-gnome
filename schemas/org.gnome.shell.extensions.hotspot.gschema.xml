@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.hotspot" path="/org/gnome/shell/extensions/hotspot/">
+    <key name="internet-interface" type="s">
+      <default>''</default>
+      <summary>Internet interface</summary>
+      <description>Network interface that provides upstream internet access.</description>
+    </key>
+    <key name="ap-interface" type="s">
+      <default>''</default>
+      <summary>Access point interface</summary>
+      <description>Network interface used for the hotspot access point.</description>
+    </key>
+    <key name="ssid" type="s">
+      <default>'My-Hotspot'</default>
+      <summary>Hotspot Name (SSID)</summary>
+      <description>The name of the hotspot network.</description>
+    </key>
+    <key name="password" type="s">
+      <default>'12345678'</default>
+      <summary>Hotspot Password</summary>
+      <description>The password for the hotspot network.</description>
+    </key>
+  </schema>
+</schemalist>
